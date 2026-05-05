@@ -1,15 +1,14 @@
+/* main.c */
 #include <stdio.h>
-#include <string.h>
+
+#include "askname.h"
 
 int main(int argc, char **argv)
 {
-    char name[255];
+    char first[255], last[255];
 
-    fgets(name, 255, stdin);
-    printf("length = %d\n", strlen(name)); /* debug line */
-    name[strlen(name)-1] = '\0'; /* remove the newline at the end */
+    askname(first, last);
 
-    printf("Hello, %s!\n", name);
+    printf("Hello, %s %s!\n", first, last);
     return 0;
 }
-У 
